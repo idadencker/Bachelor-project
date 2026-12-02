@@ -1,5 +1,12 @@
-## A short explanation for what the files consist of:
+# Bachelor Project 2024: Quantifying creativity: classification of human- and machine generated storytelling
 
+## Introduction
+This repository contains code and data for the project: Quantifying creativity: classification of human- and machine generated storytelling. <br>
+This project investigates whether machine learning can distinguish human-written short stories from AI-generated ones and whether creativity-related linguistic features influence classification. It also compares model performance with human participants' ability to identify the origin of the stories.
+The best-performing XGBoost model achieved 98.4% accuracy, significantly outperforming human participants, who achieved 61.9%. Key predictive features included repetitiveness, perplexity, variation, coherence, and syntactic complexity. 
+
+
+## Repository overview 
 <p>data-kopi.ndjson<br>
   - The raw file for all the 5000 human stories from reddit
 <p>stories_promot_1_final-kopi<br>
@@ -22,4 +29,5 @@
 
 **Note that all files are named -kopi, meaning that if the scripts/files are downloaded and runned, the names should accordingly be changed**
 
-### Feel free to contact me at 202104722@uni.au.dk if any questions or comments emerge
+## Contact
+Questions can be directed to author Ida Dencker at 202104722@uni.au.dk.
